@@ -1,0 +1,11 @@
+version: '3.4'
+
+services:
+  #TODO Update the nodejs-template service to match the project
+  nodejs-template:
+    image: nodejs-template
+    build:
+      context: .
+      dockerfile: ./Dockerfile
+    ports:
+      - 3000:3000

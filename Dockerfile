@@ -1,4 +1,4 @@
-FROM node:24
+FROM node:25
 
 # TODO Update label for the project.
 LABEL Name=nodejs-template Version=0.1.0
